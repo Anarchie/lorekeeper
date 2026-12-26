@@ -13,8 +13,8 @@ return [
     |
     */
 
-    'defaults' => [
-        'guard' => 'web',
+    'defaults'  => [
+        'guard'     => 'web',
         'passwords' => 'users',
     ],
 
@@ -32,16 +32,16 @@ return [
     | mechanisms used by this application to persist your user's data.
     |
     | Supported: "session"
-    | 
+    |
     | IMPORTANT: Do not use "token" authentication here due to TokenGuard vulnerability.
     | Install Laravel Sanctum or Passport if API functionality is needed.
     | See: https://packagist.org/security-advisories/PKSA-b41t-wbzk-9q51
     |
     */
 
-    'guards' => [
+    'guards'    => [
         'web' => [
-            'driver' => 'session',
+            'driver'   => 'session',
             'provider' => 'users',
         ],
     ],
@@ -66,7 +66,7 @@ return [
     'providers' => [
         'users' => [
             'driver' => 'eloquent',
-            'model' => App\Models\User\User::class,
+            'model'  => App\Models\User\User::class,
         ],
 
         // 'users' => [
@@ -93,8 +93,8 @@ return [
     'passwords' => [
         'users' => [
             'provider' => 'users',
-            'table' => 'password_resets',
-            'expire' => 60,
+            'table'    => 'password_resets',
+            'expire'   => 60,
         ],
     ],
 
